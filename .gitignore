@@ -1,0 +1,21 @@
+# Node
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Expo/React Native
+frontend/.expo/
+frontend/.cache/
+*.log
+
+# Build outputs
+dist/
+build/
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Reports
+docs/*.pdf
