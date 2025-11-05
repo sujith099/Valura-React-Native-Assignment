@@ -17,5 +17,4 @@ build/
 .DS_Store
 Thumbs.db
 
-# Reports
-docs/*.pdf
+# Reports (keep PDFs tracked)
